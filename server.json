@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "dev.unfilteredmcp/directory",
+  "description": "Open MCP server directory and keyless remote meta-MCP covering the general MCP catalog plus explicitly tagged NSFW and restricted legal verticals (adult 18+, iGaming, unfiltered AI, crypto, cannabis).",
+  "repository": {
+    "url": "https://github.com/jorgelab-gif/unfilteredmcp.dev",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://unfilteredmcp.dev/mcp"
+    }
+  ]
+}
