@@ -1,0 +1,8 @@
+name = "unfilteredmcp"
+main = "src/worker.js"
+compatibility_date = "2025-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "unfilteredmcp-db"
+database_id = "7bd9bf14-0fc9-495f-a946-379c13349eb4"

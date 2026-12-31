@@ -1,0 +1,10 @@
+{
+  "name": "unfilteredmcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/worker.js && node --check src/report_card_page.js && node --check src/report_card_data.js",
+    "deploy": "wrangler deploy"
+  }
+}
